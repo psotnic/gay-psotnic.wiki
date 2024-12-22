@@ -10,6 +10,6 @@
 .bc <bot> cfg sasl-mechanism 1
 .bc <bot> cfg sasl-username patrick
 .bc <bot> cfg sasl-password password123
-.bc <bot> cfg +server ipv4:dev.ircnet.ca 6667
+.bc <bot> cfg +server dev.ircnet.ca 6667
 .bc <bot> cfg-save
 ```
