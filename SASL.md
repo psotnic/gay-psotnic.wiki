@@ -1,7 +1,7 @@
 ## Confguration
 | Option  | Description |
 | ------------- | ------------- |
-| sasl-mechanism| <ul><li>0 - disabled</li><li>1 - PLAIN</li><li>2 - EXTERNAL</li><li>3 - SCRAM-SHA-1</li><li>4 - SCRAM SHA-256</li><li>5 - SCRAM-SHA-512</li>  |
+| sasl-mechanism| 0 - disabled<br>1 - PLAIN<br>2 - EXTERNAL<br>3 - SCRAM-SHA-1<br>4 - SCRAM SHA-256<br>5 - SCRAM-SHA-512 |
 | sasl-username  | Your login ID  |
 | sasl-password | Your password |
 
